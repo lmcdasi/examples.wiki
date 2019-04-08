@@ -5,3 +5,5 @@ Project with different examples/how-to's
    * Client uses Server Source Event (or SSE);
    * Client uses Websockets;
    * Client uses AJAX (or XMLHTTPRequests);
+2. Ubuntu
+   * Partman sample of a disk parition containing BTRFS
